@@ -25,6 +25,9 @@ jobs:
       env:
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     
+    - name: Add .nojekyll to disable Jekyll
+      run: touch dist/.nojekyll
+    
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v3
       with:
